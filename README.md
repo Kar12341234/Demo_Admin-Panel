@@ -1,4 +1,4 @@
-# Modern Admin Panel Demo
+# Admin Panel Template | React SaaS Dashboard
 
 A polished, responsive Admin Panel demo built for Fiverr and Upwork portfolio presentation. It demonstrates the kind of B2B management system, internal tool, user management screen, analytics dashboard, and business back office interface clients commonly request.
 
@@ -40,9 +40,18 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 ## Build
 
 ```bash
-npm run build
+
 ```
 
 ## Portfolio Use
 
 This project is designed as a commercial-style admin dashboard demo suitable for screenshots, proposals, and portfolio listings on freelance platforms.
+
+## Keywords
+Admin Panel
+React Dashboard
+SaaS Admin
+Internal Tool
+Management System
+Business Dashboard
+npm run build
